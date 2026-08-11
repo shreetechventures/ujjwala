@@ -8,13 +8,12 @@ export function Hero() {
     <section
       id="home"
       aria-labelledby="hero-title"
-      className="relative flex min-h-[92svh] items-end overflow-hidden bg-navy pb-0 pt-28"
+      className="relative flex min-h-[92svh] flex-col items-end overflow-hidden bg-navy pb-0 pt-28"
     >
       <img
         src={images.hero}
-        alt="CNC machining equipment in a modern industrial workshop"
+        alt="Manufacturing team working on equipment in an industrial factory"
         className="absolute inset-0 h-full w-full object-cover"
-        fetchPriority="high"
       />
       <div className="absolute inset-0 bg-gradient-to-r from-navy-dark/95 via-navy/75 to-navy/35" />
       <Container className="relative z-10 w-full pb-20">
@@ -47,7 +46,7 @@ export function Hero() {
       >
         <ChevronDown className="animate-bounce" />
       </a>
-      <div className="relative z-10 w-full bg-navy/95">
+      <div className="relative z-10 w-full shrink-0 bg-navy/95">
         <Container className="grid grid-cols-2 divide-x divide-white/10 py-5 md:grid-cols-4">
           {stats.map((stat) => (
             <div key={stat.label} className="px-4 text-center first:pl-0 last:pr-0">

@@ -22,11 +22,11 @@ import {
   Gauge,
 } from "lucide-react";
 export const images = {
-  hero: "https://images.unsplash.com/photo-1565793298595-6a879b1d9492?auto=format&fit=crop&w=2000&q=80",
+  hero: "https://images.unsplash.com/photo-1654703680126-7cbf0f11a40b?auto=format&fit=crop&w=2000&q=80",
   intro:
-    "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1000&q=80",
+    "https://images.unsplash.com/photo-1748348389780-3eb3ce44ac65?auto=format&fit=crop&w=1000&q=80",
   workshop:
-    "https://images.unsplash.com/photo-1537462715879-360eeb61a0ad?auto=format&fit=crop&w=1200&q=80",
+    "https://images.unsplash.com/photo-1741437137271-b0cc001ea10c?auto=format&fit=crop&w=1200&q=80",
 };
 export type IconItem = { title: string; description?: string; icon: LucideIcon };
 export const navItems = [
@@ -144,7 +144,7 @@ export const detailedServices: DetailedService[] = [
     description:
       "High-repeatability turned and milled parts for critical applications, supported by inspection reports and production traceability.",
     image:
-      "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1711418235199-171c8ecb9d12?auto=format&fit=crop&w=1200&q=80",
     specs: [
       "EN8, EN19, SS and engineering plastics",
       "Turning tolerance up to ±0.02 mm",
@@ -157,7 +157,7 @@ export const detailedServices: DetailedService[] = [
     description:
       "Long-life liners, shafts, bushings and wear plates engineered to reduce downtime in abrasive and high-load environments.",
     image:
-      "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1738162837619-5d0b158abcec?auto=format&fit=crop&w=1200&q=80",
     specs: [
       "AR plate, EN24, SS and bronze",
       "Surface finish up to Ra 1.6 μm",
@@ -170,7 +170,7 @@ export const detailedServices: DetailedService[] = [
     description:
       "Production tooling, inspection gauges and assembly fixtures that improve repeatability, operator safety and changeover times.",
     image:
-      "https://images.unsplash.com/photo-1537462715879-360eeb61a0ad?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1676646693434-8ee684e8ba49?auto=format&fit=crop&w=1200&q=80",
     specs: [
       "Hardened tool steels and P20",
       "Gauge repeatability ±0.03 mm",
@@ -196,7 +196,7 @@ export const detailedServices: DetailedService[] = [
     description:
       "A single accountable partner for reverse engineering, drawing development, manufacture, inspection and dispatch.",
     image:
-      "https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1654703680126-7cbf0f11a40b?auto=format&fit=crop&w=1200&q=80",
     specs: [
       "2D/3D CAD and DFM support",
       "Prototype-to-production transitions",
@@ -227,7 +227,7 @@ export const projects: Project[] = [
     title: "Cement Mill Wear Package",
     category: "Cement",
     image:
-      "https://images.unsplash.com/photo-1565610222536-ef125c59da2e?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1764114441097-6a475eca993d?auto=format&fit=crop&w=1000&q=80",
     challenge: "Frequent liner failures were creating unplanned maintenance shutdowns.",
     solution: "Mapped wear zones and supplied profiled AR plate liners with matched fasteners.",
     result: "Extended service interval by 42% in the first operating cycle.",
@@ -236,7 +236,7 @@ export const projects: Project[] = [
     title: "Water Treatment Process Module",
     category: "Water Treatment",
     image:
-      "https://images.unsplash.com/photo-1538300342682-cf57afb97285?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1513828583688-c52646db42da?auto=format&fit=crop&w=1000&q=80",
     challenge:
       "A municipal project needed repeatable stainless modules within a tight site schedule.",
     solution: "Built and pressure-tested pre-assembled SS pipe and support modules in Pune.",
@@ -246,7 +246,7 @@ export const projects: Project[] = [
     title: "Hydraulic Manifold Batch",
     category: "Industrial",
     image:
-      "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1711418235199-171c8ecb9d12?auto=format&fit=crop&w=1000&q=80",
     challenge: "Inconsistent outsourced machining was causing leaks on a hydraulic platform.",
     solution: "Standardised datum control and introduced 100% dimensional and thread inspection.",
     result: "Reduced rework from 8% to below 1% across 1,200 parts.",
@@ -255,7 +255,7 @@ export const projects: Project[] = [
     title: "Pharma Change-Part Tooling",
     category: "Pharma",
     image:
-      "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1748348389780-3eb3ce44ac65?auto=format&fit=crop&w=1000&q=80",
     challenge: "A packaging line needed hygienic change parts for a new bottle format.",
     solution: "Machined and passivated SS tooling with clear identification and spares.",
     result: "Improved format changeover consistency across three production shifts.",
@@ -264,7 +264,7 @@ export const projects: Project[] = [
     title: "Agri Equipment Chassis",
     category: "Agriculture",
     image:
-      "https://images.unsplash.com/photo-1605000797499-95a51c5269ae?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1776771543561-bf6dd80bb12f?auto=format&fit=crop&w=1000&q=80",
     challenge: "A growing OEM required stronger chassis without increasing part count.",
     solution: "Re-engineered the welded assembly for stiffness, access and simplified fabrication.",
     result: "Lowered assembly hours by 18% while increasing frame rigidity.",

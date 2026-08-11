@@ -61,7 +61,7 @@ export function About() {
           <div className="mt-16 grid items-center gap-8 bg-white p-4 shadow-sm sm:p-6 md:grid-cols-2">
             <img
               src={images.workshop}
-              alt="Ujjawal Engineering workshop with industrial machinery"
+              alt="Workers operating machinery on a modern factory floor"
               className="aspect-video w-full object-cover"
               loading="lazy"
               decoding="async"

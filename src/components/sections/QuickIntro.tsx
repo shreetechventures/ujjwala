@@ -11,7 +11,7 @@ export function QuickIntro() {
           <div className="overflow-hidden">
             <img
               src={images.intro}
-              alt="Engineer reviewing a precision-machined component in the workshop"
+              alt="Engineer inspecting stainless steel equipment in an industrial facility"
               className="aspect-[4/3] w-full object-cover"
               loading="lazy"
               decoding="async"
