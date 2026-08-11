@@ -8,11 +8,17 @@ export function useFormValidation() {
   const [success, setSuccess] = useState(false);
   const errorSummaryRef = useRef<HTMLDivElement>(null);
   const submitUiOnly = async (nextErrors: FormErrors, reset: () => void) => {
-    setErrors(nextErrors); setSuccess(false);
-    if (Object.keys(nextErrors).length) { window.setTimeout(() => errorSummaryRef.current?.focus(), 0); return; }
+    setErrors(nextErrors);
+    setSuccess(false);
+    if (Object.keys(nextErrors).length) {
+      window.setTimeout(() => errorSummaryRef.current?.focus(), 0);
+      return;
+    }
     setSubmitting(true);
     await new Promise((resolve) => window.setTimeout(resolve, 700)); // UI-only submission stub; no backend is connected.
-    setSubmitting(false); setSuccess(true); reset();
+    setSubmitting(false);
+    setSuccess(true);
+    reset();
   };
   return { errors, setErrors, submitting, success, setSuccess, errorSummaryRef, submitUiOnly };
 }
