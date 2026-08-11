@@ -28,7 +28,9 @@ export function ServicesDetail() {
                 <div>
                   <img
                     src={service.image}
-                    alt={`${service.title} in an industrial engineering workshop`}
+                    alt={
+                      service.imageAlt ?? `${service.title} in an industrial engineering workshop`
+                    }
                     className="aspect-[4/3] w-full object-cover"
                     loading="lazy"
                     decoding="async"

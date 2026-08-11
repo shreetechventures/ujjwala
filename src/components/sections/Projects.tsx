@@ -49,7 +49,7 @@ export function Projects() {
                 <article className="h-full overflow-hidden border border-line bg-white shadow-sm">
                   <img
                     src={project.image}
-                    alt={`${project.title} project`}
+                    alt={project.imageAlt ?? `${project.title} project`}
                     className="aspect-[16/10] w-full object-cover"
                     loading="lazy"
                     decoding="async"

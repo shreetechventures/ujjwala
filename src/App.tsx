@@ -22,12 +22,12 @@ function App() {
         <Hero />
         <QuickIntro />
         <ServicesPreview />
-        <ServicesDetail />
         <Industries />
-        <Projects />
         <WhyChooseUs />
-        <Quality />
         <About />
+        <ServicesDetail />
+        <Projects />
+        <Quality />
         <Clients />
         <Careers />
         <Contact />

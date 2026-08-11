@@ -64,7 +64,9 @@ export function Header() {
       </div>
       <div
         id="mobile-menu"
-        className={`absolute inset-x-0 top-20 bg-navy px-5 pb-7 shadow-xl transition-transform lg:hidden ${open ? "translate-y-0" : "-translate-y-[140%]"}`}
+        aria-hidden={!open}
+        hidden={!open}
+        className="absolute inset-x-0 top-20 bg-navy px-5 pb-7 shadow-xl transition-transform lg:hidden"
       >
         <nav aria-label="Mobile navigation" className="flex flex-col">
           {navItems.map((item) => (
