@@ -1,32 +1,32 @@
-# React + TypeScript + Vite
+# Ujjawal Engineering
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Premium single-page marketing site for a Pune-based precision engineering and industrial fabrication company.
 
-Currently, two official plugins are available:
+## Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Vite
+- React 18
+- TypeScript
+- Tailwind CSS v3
+- Lucide React (pinned)
+- ESLint
 
-## React Compiler
+## Commands
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+npm install
+npm run dev
+npm run build
+npm run lint
+npx tsc --noEmit
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Content and configuration
+
+- Swap copy, service data, projects, testimonials, contact details and image URLs in `src/data/siteData.ts`.
+- SEO structured data is generated from typed site data in `src/data/seoData.ts`.
+- Replace the placeholder social URLs in `src/components/layout/Footer.tsx`.
+- Replace the UI-only form submissions in `src/hooks/useFormValidation.ts` with a backend integration when available.
+- Brand assets live in `public/brand-mark.svg` and `public/site.webmanifest`.
+
+Forms intentionally simulate submission in the browser and do not send data to a backend.

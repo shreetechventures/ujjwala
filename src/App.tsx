@@ -13,5 +13,6 @@ import { Quality } from "./components/sections/Quality";
 import { Clients } from "./components/sections/Clients";
 import { Careers } from "./components/sections/Careers";
 import { Contact } from "./components/sections/Contact";
-function App() { return <><Header /><main><Hero /><QuickIntro /><ServicesPreview /><ServicesDetail /><Industries /><Projects /><WhyChooseUs /><Quality /><About /><Clients /><Careers /><Contact /></main><Footer /><WhatsAppButton /></>; }
+import { structuredData } from "./data/seoData";
+function App() { return <><Header /><main><Hero /><QuickIntro /><ServicesPreview /><ServicesDetail /><Industries /><Projects /><WhyChooseUs /><Quality /><About /><Clients /><Careers /><Contact /></main><Footer /><WhatsAppButton /><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }} /></>; }
 export default App;
