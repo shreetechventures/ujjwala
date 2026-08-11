@@ -7,5 +7,11 @@ import { ServicesPreview } from "./components/sections/ServicesPreview";
 import { Industries } from "./components/sections/Industries";
 import { WhyChooseUs } from "./components/sections/WhyChooseUs";
 import { About } from "./components/sections/About";
-function App() { return <><Header /><main><Hero /><QuickIntro /><ServicesPreview /><Industries /><WhyChooseUs /><About /></main><Footer /><WhatsAppButton /></>; }
+import { ServicesDetail } from "./components/sections/ServicesDetail";
+import { Projects } from "./components/sections/Projects";
+import { Quality } from "./components/sections/Quality";
+import { Clients } from "./components/sections/Clients";
+import { Careers } from "./components/sections/Careers";
+import { Contact } from "./components/sections/Contact";
+function App() { return <><Header /><main><Hero /><QuickIntro /><ServicesPreview /><ServicesDetail /><Industries /><Projects /><WhyChooseUs /><Quality /><About /><Clients /><Careers /><Contact /></main><Footer /><WhatsAppButton /></>; }
 export default App;
